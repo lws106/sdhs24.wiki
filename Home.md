@@ -33,10 +33,10 @@ page_사대부고1
 1. 이우석 그는 무엇을 하고싶은가?
 
 * 그는 전교회장이 되고싶다. 
-* [그가 생각하고 있는 공약] (https://github.com/lws106/sdhs24/blob/main/%EA%B3%B5%EC%95%BD.pdf)
+* [그가 생각하고 있는 공약](https://github.com/lws106/sdhs24/blob/main/%EA%B3%B5%EC%95%BD.pdf)
 * 그는 방송쪽 진로 (아나운서/PD)를 꿈꾸고 있다.
-* [그의 희망 진로 1] (https://namu.wiki/w/%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C)
-* [그의 희망 진로 2] (https://namu.wiki/w/PD)
+* [그의 희망 진로 1](https://namu.wiki/w/%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C)
+* [그의 희망 진로 2](https://namu.wiki/w/PD)
 
 2. 강원사대부고 방송부 EBS
 
