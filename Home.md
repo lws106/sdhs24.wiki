@@ -27,3 +27,12 @@ page_사대부고1
 * 그는 강원사대부고에서 정보와 프로그래밍 기타 등등을 가르치고 있다.
 * 으아아라랑러ㅏㅇ러ㅏㅇ러ㅏ라라라 ㄹ
 * [그가 좋아하는 것](https://blog.kakaocdn.net/dn/cO3aNt/btqNqC6nkl7/t2D9attthY1rzHGGIOtpi0/img.png)
+
+# 연습
+
+1. 이우석 그는 무엇을 하고싶은가?
+
+* 그는 전교회장이 되고싶다. 
+* 그는 방송쪽 진로 (아나운서/PD)를 꿈꾸고 있다.
+* [그의 희망 진로 1] (https://namu.wiki/w/%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C)
+* [그의 희망 진로 2] (https://namu.wiki/w/PD)
